@@ -1,0 +1,6 @@
+{
+  "name": "ZeroVault",
+  "description": "Privacy-first, completely offline Android password manager with SQLCipher AES-256 encryption, Android Keystore protection, biometric authentication, password generator, local security health auditing, and AES-256-GCM encrypted backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
